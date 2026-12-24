@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERN TIDES — sail, ride and walk the nine-island archipelago to relight 9 beacons</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23ffd166'/%3E%3C/svg%3E">
+<meta name="description" content="LANTERN TIDES: an open-world archipelago game. Sail, ride and walk nine islands to relight 9 beacons — 12 chart tasks, 3 vehicles, 18 tide relics, 20 feats, 3 difficulties + free-roam.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b2340; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="LANTERN TIDES open world game: move with WASD or arrow keys, press E to ride, sail, talk and light beacons, M for the map"></canvas>
+<p id="status" role="status" aria-live="polite">LANTERN TIDES: pilih kesulitan, lalu tekan Enter untuk berlayar.</p>
+<script type="module" src="./src/game-main.js"></script>
+</body>
+</html>
